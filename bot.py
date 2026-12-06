@@ -2,7 +2,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, ContextTypes
 import random, os
 
-TOKEN = os.environ.get("BOT_TOKEN")
+TOKEN = os.environ.get("9235711292:AAEwnBBdXYirK0vda4AnRsL0xhhDu_cRl0U")
 
 # ============ 100 WORD PAIRS - SPY ============
 WORD_PAIRS = [
